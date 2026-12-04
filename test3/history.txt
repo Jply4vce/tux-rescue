@@ -1,0 +1,487 @@
+    1  cd
+    2  pwd
+    3  mkdir -p cli_practice_1/Dawson/first_year/semester_1/Infrastructure_I/lab_cli
+    4  cd cli_practice_1
+    5  cd Dawson
+    6  cd first_year
+    7  cd semester_1
+    8  cd Infrastructure_I
+    9  cd lab_cli
+   10  pwd
+   11  cd ../..
+   12  pwd
+   13  cd
+   14  pwd
+   15  cd
+   16  git clone https://gitlab.com/vimapo/160-fall-2026.git
+   17  cd 160-fall-2026
+   18  git --version
+   19  su - 
+   20  exit
+   21  sude ls /root
+   22  sudo ls /root
+   23  cd
+   24  git clone https://gitlab.com/vimapo/160-fall-2026.git
+   25  cd 16-fall-2026
+   26  sudo apt install git
+   27  git clone https://gitlab.com/vimapo/160-fall-2026.git
+   28  cd 160-fall-2026
+   29  cd lost_penguin
+   30  cat START_HERE.txt
+   31  pwd
+   32  cd igloo
+   33  ls
+   34  cat welcome.txt
+   35  pwd
+   36  cat FLAG.yxt
+   37  cat FLAG.txt
+   38  cd kitchen
+   39  ls
+   40  cat fridge.txt
+   41  cd ..
+   42  pwd
+   43  cd kitchen
+   44  cat ice_cube.txt
+   45  cd ..
+   46  cd bedroom
+   47  ls
+   48  cat pillow.txt
+   49  cat .secret_fish.txt 
+   50  cd ../..
+   51  ls
+   52  cd vault
+   53  cat door.txt
+   54  cd
+   55  pwd
+   56  echo Jonathan Bredy > signature.txt
+   57  echo FLAG{cold_fish} >> signature.txt
+   58  date >> signature.txt
+   59  pwd >> signature.txt
+   60  ip a >> signature.txt
+   61  cat signature.txt
+   62  cd
+   63  git clone https://gitlab.com/vimapo/160-fall-2026.git
+   64  cd 160-fall-2026
+   65  cd lost_penguin
+   66  cat START
+   67  cat START_HERE.txt
+   68  cat welcome.txt
+   69  cd igloo
+   70  ls
+   71  cat welcome.txt
+   72  cd kitchen
+   73  ls
+   74  cat fridge.txt
+   75  cd ..
+   76  pwd
+   77  cd bedroom
+   78  ls
+   79  cat pillow.txt
+   80  ls -al
+   81  cat .secret_fish.txt 
+   82  cd ../..
+   83  ls
+   84  cd vault
+   85  cat door.txt
+   86  cd
+   87  pwd
+   88  echo Jonathan Bredy > signature.txt
+   89  echo FLAG{cold_fish} >> signature.txt
+   90  date >> signature.txt
+   91  pwd >> signature.txt
+   92  ip a >> signature.txt
+   93  cat signature.txt
+   94  mkdir os_2_lab
+   95  cd os_2_lab
+   96  git clone https://gitlab.com/vimapo/160-fall-2026.git
+   97  cd 160-fall-2026
+   98  ls
+   99  cat README.md
+  100  ls
+  101  cd boot_camp
+  102  cat START_HERE.txt
+  103  cd gym
+  104  cat 1_build.txt
+  105  cd ../../..
+  106  pwd
+  107  mkdir -p my_gym/toolbox/small_tools
+  108  cd my_gym
+  109  ls
+  110  ls toolbox
+  111  cd ..
+  112  touch toolbox/hammer.txt
+  113  cd my_gym
+  114  touch toolbox/hammer.txt
+  115  ls
+  116  ls toolbox
+  117  ls
+  118  ls toolbox
+  119  cd 160-fall-2026
+  120  ls
+  121  cd ..
+  122  mkdir os_2_lab
+  123  cd os_2_lab
+  124  cd 160-fall-2026
+  125  ls
+  126  cd boot_camp
+  127  cat START_HERE.txt
+  128  cd gym
+  129  cat 1_build.txt
+  130  cd ../../..
+  131  pw
+  132  pwd
+  133  cd my_gym
+  134  ls
+  135  ls toolbox
+  136  cat ../
+  137  cat../160-fall-2026/boot_camp/gym/2_copy.txt
+  138  cat ../160-fall-2026/boot_camp/gym/2_copy.txt
+  139  cp ../160-fall-2026/boot_camp/gym/fish_bone.txt toolbox/ls toolbo
+  140  cp ../160-fall-2026/boot_camp/gym/fish_bone.txt toolbox/ls toolbox
+  141  cp ../160-fall-2026/boot_camp/gym/fish_bone.txt toolbox/ ls toolbox
+  142  cp ../160-fall-2026/boot_camp/gym/fish_bone.txt toolbox/
+  143  ls toolbox
+  144  cp ../160-fall-2026/boot_camp/gym/rusty_key.txt toolbox/shiny_key.txt
+  145  ls toolbox
+  146  cat toolbox/shiny_key.txt
+  147  cat ../160-fall-2026/boot_camp/gym/3_move.txt 
+  148  mv toolbox/hammer.txt toolbox/small_tools/
+  149  ls toolbox
+  150  ls toolbox/small_tools
+  151  mv toolbox/fish_bone.txt toolbox/fish_fork.txt
+  152  ls toolbox
+  153  cat ../160-fall-2026/boot_camp/gym/4_delete.txt 
+  154  rm toolbox/shiny_key.txt 
+  155  ls toolbox/
+  156  rmdir toolbox
+  157  rm -r toolbox
+  158  ls
+  159  cd ..
+  160  rmdir my_gym
+  161  ls
+  162  cd 160-fall-2026/boot_camp/repository
+  163  cat step_1_gitlab.txt 
+  164  mkdir os_git_graded
+  165  cd os_git_graded
+  166  git clone https://gitlab.com/vimapo/160-fall-2026.git
+  167  git clone https://github.com/Jply4vce/tux-rescue.git
+  168  cd 160-fall-2026/meltdown
+  169  cat START_HERE.txt 
+  170  ls
+  171  cd igloo
+  172  ls
+  173  cat ice_cube.txt
+  174  ls -al
+  175  cat .secret_fish.txt 
+  176  cd ..
+  177  cat orders/phase_1.txt 
+  178  tree --version
+  179  sudo apt install tree
+  180  tree --version
+  181  git config --list
+  182  mkdir -p rescued/wet
+  183  cd rescued
+  184  cd wet
+  185  touch towel.txt
+  186  tree rescued
+  187  cd
+  188  tree
+  189  tree rescued
+  190  os_git_graded/160-fall-2026/meltdown/rescued
+  191  cd os_git_graded/160-fall-2026/meltdown/rescued
+  192  ls
+  193  cd wet
+  194  touch rescue_log.txt
+  195  ls
+  196  echo Jonathan Bredy >> rescue_log.txt
+  197  date >> rescue_log.txt 
+  198  cat rescue_log.txt 
+  199  cat help.txt
+  200  cd ../..
+  201  cat help.txt
+  202  cat orders/phase_1.txt
+  203  ls
+  204  cat orders/phase_2.txt 
+  205  cp maze/north/the_corridor_that_never_ends_so_please_use_tab_completion/right\ door/treasure_chest.txt ../../tux-rescue/rescued/
+  206  cp igloo/.secret_fish.txt ../../tux-rescue/rescued/
+  207  cp lobby/welcome.txt ../../tux-rescue/rescued/
+  208  tree -a rescued/
+  209  cd ../..
+  210  tux-rescue/rescued/
+  211  cd tux-rescue/rescued/
+  212  ls
+  213  ls -al
+  214  git push
+  215  ls
+  216  git add .
+  217  git push
+  218  git status
+  219  git commit -m "Lab finished"
+  220  git push
+  221  ls
+  222  cd os_git_graded
+  223  ls
+  224  cd tux-rescue/
+  225  ls
+  226  ls -al
+  227  pwd
+  228  tree --version
+  229  git config --list
+  230  mkdir -p rescued/wet
+  231  cd rescued/wet
+  232  touch towel.txt
+  233  touch rescue_log.txt
+  234  echo Jonathan Bredy >> rescue_log.txt
+  235  date >> rescue_log.txt
+  236  cat rescue_log.txt 
+  237  git add .
+  238  git commit -m "Phase 1 done"
+  239  git push
+  240  cat orders/phase_2.txt
+  241  cd ../../..
+  242  cd 160-fall-2026/meltdown/
+  243  tree -d
+  244  cd maze
+  245  ls
+  246  cd dark room
+  247  cd dark_room
+  248  cd dark room
+  249  cd light room
+  250  cd dark room
+  251  cat map.txt
+  252  ls -al
+  253  cd .
+  254  ls
+  255  cd north
+  256  ls -al
+  257  cd ice_cave
+  258  cd ice cave
+  259  cd the_corridor_that_never_ends_so_please_use_tab_completion/
+  260  ls
+  261  cat note.txt
+  262  cd right door
+  263  cd left door
+  264  ls
+  265  ls -al
+  266  cd right door
+  267  cd right\ door/
+  268  ls
+  269  cat treasure_chest.txt 
+  270  cd ../../../..
+  271  cd lobby
+  272  ls
+  273  cat welcome.txt
+  274  cd ..
+  275  cd maze/north/the_corridor_that_never_ends_so_please_use_tab_completion/
+  276  cd right\ door/
+  277  cat treasure_chest.txt 
+  278  cp treasure_chest.txt home/dasuperior/os_git_graded/tux-rescue/rescued
+  279  cd../../../../../..
+  280  cd ../../../../..
+  281  cd meltdown/
+  282  cd igloo/
+  283  ls
+  284  cat ice_cube.txt 
+  285  ls -al
+  286  cat .secret_fish.txt 
+  287  cd ..
+  288  cd lobby
+  289  ls
+  290  cat welcome.txt 
+  291  cd os_git_graded/160-fall-2026/meltdown/
+  292  ls
+  293  cd l
+  294  cd library/
+  295  ls -al
+  296  cat librarian.txt 
+  297  cat book_09.txt
+  298  cp book_9.txt /home/dasuperior/os_git_graded/tux-rescue/rescued/big_book.txt
+  299  cp book_09.txt /home/dasuperior/os_git_graded/tux-rescue/rescued/big_book.txt
+  300  cd ..
+  301  ls
+  302  cd server_room/
+  303  ls -al
+  304  cd rack_2
+  305  ls -al
+  306  cd .cold_storage/
+  307  ls -al
+  308  cat tux_diary.txt 
+  309  cp /home/dasuperior/os_git_graded/tux-rescue/rescued/
+  310  cp /home/dasuperior/os_git_graded/tux-rescue/rescued
+  311  cp tux_diary.txt /home/dasuperior/os_git_graded/tux-rescue/rescued
+  312  tree -a rescued
+  313  cd ../../../../..
+  314  tree -a rescued
+  315  ls
+  316  cd tux-rescue/
+  317  tree -a rescued
+  318  cd rescued/
+  319  ls
+  320  cd ..
+  321  mv .secret_fish.txt rescued/secret_fish.txt
+  322  cd rescued/
+  323  mv .secret_fish.txt /tux-rescue/rescued/secret_fish.txt
+  324  mv .secret_fish.txt secret_fish.txt
+  325  ls
+  326  cd wet
+  327  ls -al
+  328  git status
+  329  git log
+  330  git log --oneline
+  331  git commit -m "phase 3 done"
+  332  git add . 
+  333  git commit -m "phase 3 done"
+  334  git status
+  335  git add .
+  336  git log --oneline
+  337  git add .
+  338  git commit -m "phase 3 done"
+  339  git commit -a
+  340  tree os_git_graded/
+  341  os_git_graded/160-fall-2026/meltdown/orders/
+  342  cd os_git_graded/160-fall-2026/meltdown/orders/
+  343  cat phase_3.txt
+  344  tree -a rescued
+  345  cd ../..
+  346  cd ..
+  347  ls
+  348  cd tux-rescue/
+  349  cd rescued/
+  350  ls
+  351  cd ..
+  352  tree -a rescued/
+  353  git add .
+  354  git status
+  355  git commit -m "phase 3 done"
+  356  git push
+  357  Jply4vce
+  358  git push
+  359  cd ..
+  360  160-fall-2026/meltdown/orders/
+  361  cd 160-fall-2026/meltdown/orders/
+  362  cat phase_4.txt
+  363  cd ../../..
+  364  tux-rescue/
+  365  cd tux-rescue/
+  366  mv rescued/tux_diary.txt rescued/diary_backup.txt
+  367  cd rescued/
+  368  touch ice_free.txt
+  369  ls
+  370  cd wet
+  371  ls -al
+  372  cd ..
+  373  cd wet/
+  374  cd ../../..
+  375  mv tux-rescue/rescued/rescue_log.txt tux-rescue/
+  376  mv tux-rescue/rescued/wet/rescue_log.txt tux-rescue/
+  377  cd tux-rescue/
+  378  ls
+  379  cd rescued/
+  380  cd wet/
+  381  ls
+  382  cd ..
+  383  rm -rf wet/
+  384  ls
+  385  echo "FLAG{real_coders_never_touch_the_mouse}" >> rescue_log.txt
+  386  ls -al
+  387  cat rescue_log.txt 
+  388  echo "Jonathan Bredy" > rescue_log.txt 
+  389  cat rescue_log.txt 
+  390  echo date >> rescue_log.txt 
+  391  echo "FLAG{real_coders_never_touch_the_mouse}" >> rescue_log.txt 
+  392  cat rescue_log.txt 
+  393  echo Jonathan Bredy > rescue_log.txt 
+  394  cat rescue_log.txt 
+  395  date >> rescue_log.txt 
+  396  echo FLAG{real_coders_never_touch_the_mouse} >> rescue_log.txt 
+  397  cat rescue_log.txt 
+  398  git status
+  399  git add .
+  400  git commit -m "work done"
+  401  git push
+  402  cd ..
+  403  cd vault
+  404  ls
+  405  cd ..
+  406  cd 160-fall-2026/meltdown/vault/
+  407  ls
+  408  cat door.txt 
+  409  cd ../../..
+  410  cd tux-rescue/rescued/
+  411  cd ..
+  412  ls
+  413  cat rescue_log.txt 
+  414  echo >> "FLAG{real_coders_never_touch_the_mouse}"
+  415  cat rescue_log.txt 
+  416  echo "FLAG{real_coders_never_touch_the_mouse}" >> rescue_log.txt 
+  417  cat rescue_log.txt 
+  418  tree -a rescued/
+  419  ls
+  420  rm FLAG\{real_coders_never_touch_the_mouse\} 
+  421  LS
+  422  ls
+  423  cat rescue_log.txt 
+  424  cd rescued/
+  425  ls
+  426  rm rescue_log.txt 
+  427  ls
+  428  tree -a rescued
+  429  cd ..
+  430  tree -a rescued
+  431  git status
+  432  git add .
+  433  git statys
+  434  git status
+  435  git push
+  436  tree -a rescued
+  437  git log --oneline
+  438  git status
+  439  git add .
+  440  git commit -m "fixed mistake"
+  441  git push
+  442  tree -a rescued
+  443  git status
+  444  git log --oneline
+  445  ip a
+  446  os_git_graded/tux-rescue
+  447  cd os_git_graded/tux-rescue
+  448  git pull
+  449  ls -l
+  450  tree
+  451  tree -a
+  452  mkdir test3/docs/notes
+  453  mkdir -p test3/docs/notes
+  454  ls
+  455  cd test 3
+  456  cd test3
+  457  ls
+  458  cd docs
+  459  ls
+  460  cd ../..
+  461  cd docs/notes
+  462  ls
+  463  cd test3/docs/notes/
+  464  touch todo.txt
+  465  ls
+  466  cd ../..
+  467  touch info.txt
+  468  echo Jonathan Bredy >> info.txt
+  469  date >> info.txt
+  470  cat info.txt 
+  471  cp info.txt docs/backup.txt
+  472  cd docs
+  473  ls
+  474  cat backup.txt 
+  475  cd ..
+  476  ls
+  477  mv info.txt test3/done.txt
+  478  cd docs/notes/
+  479  ls
+  480  mv todo.txt done.txt
+  481  ls
+  482  cd ../..
+  483  touch network.txt
+  484  ls
+  485  ip a >> network.txt 
+  486  cat network.txt 
+  487  history > history.txt
